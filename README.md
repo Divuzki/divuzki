@@ -4,14 +4,14 @@
 
 Based in Winnipeg, MB. Open to software developer roles in Canada.
 
-I build web and mobile products, with most of my work around APIs, payments, and real-time features.
+I take web and mobile products from idea to launch. At university, I built TrayFoods and onboarded the vendors and student couriers who made it work. On engineering teams, I’ve shipped APIs, payments, and real-time features.
 
 ## Work I've shipped
 
 - **[Middleman](https://www.divuzki.dev/work/middleman):** Built the escrow wallet ledger and the jobs that reconcile balances; also built the Django API and Ionic React app.
 - **[Evolov](https://www.divuzki.dev/work/evolov):** Built buyer–seller messaging from the Next.js interface to the WebSocket service, moved a marketplace API from REST to GraphQL, and mentored three developers.
 - **[StudyRadar](https://www.divuzki.dev/work/studyradar):** Built live voice practice for pharmacy candidates and fixed production issues with sign-in and checkout for an Alberta-based team.
-- **[TrayFoods](https://www.divuzki.dev/work/trayfoods):** Built and launched a campus food delivery app while at university. Students could check out from multiple vendors and choose campus pickup or hostel delivery.
+- **[TrayFoods](https://www.divuzki.dev/work/trayfoods):** Built and launched a campus food delivery app while at university. Students could order from multiple vendors and choose campus pickup or hostel delivery. I onboarded 10+ vendors and 20+ student couriers.
 
 ## Code you can run
 
