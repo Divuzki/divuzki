@@ -2,7 +2,7 @@
 
 **Software Developer · Python, Django, TypeScript, React**
 
-Based in Winnipeg, MB. Open to software developer roles in Canada and to relocating to the Greater Toronto Area.
+Based in Winnipeg, MB. Open to software developer roles in Canada.
 
 I build web and mobile products, with most of my work around APIs, payments, and real-time features.
 
