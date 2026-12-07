@@ -6,14 +6,14 @@ Based in Winnipeg, MB. Open to software developer roles in Canada.
 
 I build web and mobile products with Python/Django and TypeScript/React. At university, I took TrayFoods from idea to campus launch, building the ordering, payments and courier dispatch and onboarding the people who made it run.
 
-**Start here:** [Résumé](https://www.divuzki.dev/resume) · [TrayFoods case study](https://www.divuzki.dev/work/trayfoods) · [Published iOS app](https://apps.apple.com/cd/app/trayfoods-food-delivery/id6636471365)
+**Start here:** [Résumé](https://www.divuzki.dev/resume) · [TrayFoods case study](https://www.divuzki.dev/work/trayfoods) · [Historical App Store listing](https://apps.apple.com/cd/app/trayfoods-food-delivery/id6636471365)
 
 ## Work I've shipped
 
 - **[Middleman](https://www.divuzki.dev/work/middleman):** Built the escrow wallet ledger and the jobs that reconcile balances; also built the Django API and Ionic React app.
 - **[Evolov](https://www.divuzki.dev/work/evolov):** Built buyer–seller messaging from the Next.js interface to the WebSocket service, moved a marketplace API from REST to GraphQL, and mentored three developers.
 - **[StudyRadar](https://www.divuzki.dev/work/studyradar):** Built live voice practice for pharmacy candidates and fixed production issues with sign-in and checkout for an Alberta-based team.
-- **[TrayFoods](https://www.divuzki.dev/work/trayfoods):** Built and launched a campus food delivery app while at university. Students could order from multiple vendors and choose campus pickup or hostel delivery. I onboarded 10+ vendors and 20+ student couriers.
+- **[TrayFoods](https://www.divuzki.dev/work/trayfoods):** Built and launched a campus food delivery app while at university. Students could order from multiple vendors and choose campus pickup or hostel delivery. I onboarded 10+ vendors and 20+ student couriers. TrayFoods has since ceased operations; the app is no longer functional.
 
 ## Code you can run
 
