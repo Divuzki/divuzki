@@ -4,7 +4,9 @@
 
 Based in Winnipeg, MB. Open to software developer roles in Canada.
 
-I take web and mobile products from idea to launch. At university, I built TrayFoods and onboarded the vendors and student couriers who made it work. On engineering teams, I’ve shipped APIs, payments, and real-time features.
+I build web and mobile products with Python/Django and TypeScript/React. At university, I took TrayFoods from idea to campus launch, building the ordering, payments and courier dispatch and onboarding the people who made it run.
+
+**Start here:** [Résumé](https://www.divuzki.dev/resume) · [TrayFoods case study](https://www.divuzki.dev/work/trayfoods) · [Published iOS app](https://apps.apple.com/cd/app/trayfoods-food-delivery/id6636471365)
 
 ## Work I've shipped
 
