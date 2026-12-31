@@ -1,6 +1,6 @@
 # Divine Ikhuoria
 
-**Software Engineer | Production Systems, API Integrations & Applied AI**
+**Software Specialist | Production Systems, APIs & Applied AI**
 
 Winnipeg, MB, Canada. Interested in Software Engineer and Software Developer roles in Winnipeg, Toronto or remote within Canada. I require employer support for Canadian work authorization and cannot start before authorization.
 
